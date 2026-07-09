@@ -1,0 +1,5 @@
+/home/irsyad/Gudang/Unity/Data/game_mobil/.utmp/RelWithDebInfo/5dxl5m1l/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/irsyad/Gudang/Unity/Data/game_mobil/.utmp/RelWithDebInfo/5dxl5m1l/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/irsyad/Gudang/Unity/Data/game_mobil/.utmp/RelWithDebInfo/5dxl5m1l/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/home/irsyad/Gudang/Unity/Data/game_mobil/.utmp/RelWithDebInfo/5dxl5m1l/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/home/irsyad/Gudang/Unity/Data/game_mobil/.utmp/RelWithDebInfo/5dxl5m1l/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
